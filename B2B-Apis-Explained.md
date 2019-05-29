@@ -40,7 +40,7 @@ Here you tell what scopes the client is allowed, via the "allowedScopes" entry. 
 The rest are well-known settings that are defined by the IdentityServer4 project.
 
 Also, we need to configure API resources as well, and these map directly to the "allowedScopes" entry.
-The api configuration can be found [here](../src/IdentityServer4-Extension-Grants-App/appsettings.Development.ApiResources.json)  
+The api configuration can be found [here](../blob/master/src/GraphQLPlayTokenExchangeOnlyApp/appsettings.Development.ApiResources.json)  
 ```
 {
   "apiResources": [
