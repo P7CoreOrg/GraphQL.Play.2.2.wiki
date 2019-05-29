@@ -1,16 +1,14 @@
-# B2B Apis Explained
+The GraphQL.Play Kit is meant to minimize the work needed to introduce a new client that is authorized to call APIs and the implementation of the final API.
 
-The GraphQL.Play Kit is meant to minimize the work needed to introduce a new client that is authorized to call apis and the implementation of the final api.
-
-From the perspective of the kit the following has to be introduced;
+From the perspective of the kit, the following has to be introduced;
 1. Introduce in a new client
-2. Configure in known apis, i.e. 3PApi
+2. Configure in known APIs, i.e. 3PApi
 3. Configure Authorization rules
 4. Write the API
 5. Register the API via asp.net core's DI
 
 ## Introduce a new client  
-A new client is configured in via the OAuth2 component and is currently added in [appsettings.Development.Clients.json](../src/IdentityServer4-Extension-Grants-App/appsettings.Development.Clients.json)  
+A new client is configured in via the OAuth2 component and is currently added in [appsettings.Development.Clients.json](../blob/master/src/GraphQLPlayApiOnlyApp/appsettings.Development.Clients.json)  
 ```
 "b2b-client": {
       "namespace": "b2b-org",
@@ -38,10 +36,10 @@ A new client is configured in via the OAuth2 component and is currently added in
     }
 ```
 
-Here you tell what scopes the client is allowed, via the "allowedScopes" entry.  Also you might have many clients that you want to orgainize into a group.  This is done using the "namespace" entry.
-The rest are well known settings that are defined by the IdentityServer4 project.
+Here you tell what scopes the client is allowed, via the "allowedScopes" entry.  Also, you might have many clients that you want to organize into a group.  This is done using the "namespace" entry.
+The rest are well-known settings that are defined by the IdentityServer4 project.
 
-Also we need to configure api resources as well, and these map directly to the "allowedScopes" entry.
+Also, we need to configure API resources as well, and these map directly to the "allowedScopes" entry.
 The api configuration can be found [here](../src/IdentityServer4-Extension-Grants-App/appsettings.Development.ApiResources.json)  
 ```
 {
@@ -72,8 +70,8 @@ curl -X POST \
 ```  
 
 ## Configurable Authorization of GraphQL mutation and query  
-Mutations are currently hard-coded to require authorization, but you can do fine-grained configuration of what is required in the bearer token to access a specific query or mutation.  
-The graphQL configuration can be found [here](../src/IdentityServer4-Extension-Grants-App/appsettings.graphql.json) 
+Mutations are currently hard-coded to require an authorization, but you can do the fine-grained configuration of what is required in the bearer token to access a specific query or mutation.  
+The graphQL configuration can be found [here](../blob/master/src/GraphQLPlayApiOnlyApp/appsettings.graphql.json) 
 ```
 "graphQLFieldAuthority": {
     "records": [
@@ -104,20 +102,20 @@ The above states that the bear access_token must have a scope "3PApi" to gain ac
 
 ## The PublishState APIS
 
-The B2BPublisher api project is [here](../src/B2BPublisher)  
-The api contains mutation and query, and there are other example of this in the Orders project brought over from GraphQL.NET.  
+The B2BPublisher API project is [here](../blob/master/src/B2BPublisher)  
+The API contains mutation and query, and there are other examples of this in the Orders project brought over from GraphQL.NET.  
 
 ## Registering the APIS
-As usual, this is  done in our apps [Startup.cs](../src/IdentityServer4-Extension-Grants-App/Startup.cs)  
+As usual, this is  done in our apps [Startup.cs](../blob/master/src/GraphQLPlayApiOnlyApp/Startup.cs)  
 ```
 services.AddB2BPublisherTypes();
 services.AddInMemoryB2BPlublisherStore();
 ```
 
-Typically you register the GraphQL stuff, and then all our downstream services.  In this case the only downstream service I have is an InMemoryB2BPlublisherStore.  In production, I would expect to register a store that uses a database.  
+Typically you register the GraphQL stuff, and then all our downstream services.  In this case, the only downstream service I have is an InMemoryB2BPlublisherStore.  In production, I would expect to register a store that uses a database.  
 
 
-# And Thats it.. Lets make the calls.
+# And That's it. Let's make the calls.
 
 ## Get your client_credentials access_token
 ```
