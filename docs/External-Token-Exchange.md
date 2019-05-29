@@ -281,9 +281,9 @@ The Kit exposes the following OAuth2 extension grants, and this reponse is telli
 
 There are also extension grants available that are basically a la carte apis to the OAuth2 token endpoint to mint arbitrary tokens.   
 ### Extension Grants  
-[arbitrary_no_subject](./arbitrary_no_subject.md)  
-[arbitrary_identity](./arbitrary_identity.md)  
-[arbitrary_resource_owner](./arbitrary_resource_owner.md)  
+[arbitrary_no_subject](arbitrary_no_subject)  
+[arbitrary_identity](arbitrary_identity)  
+[arbitrary_resource_owner](arbitrary_resource_owner)  
 
 
 # Walkthrough  
