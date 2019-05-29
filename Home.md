@@ -3,28 +3,28 @@
 
 # What does this app do and why do I want it?  
 
-This project is a **GraphQL.NET based starter kit** that uses a plugin model when bringing in new APIs.  The goal was to make it as simple as possible when adding apis by fully adpoting how apis are writing with the [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet).  
+This project is a **GraphQL.NET based starter kit** that uses a plugin model when bringing in new APIs.  The goal was to make it as simple as possible when adding APIs by fully adopting how APIs are writing with the [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet).  
 
 ![alt text](docs/GraphQLPlay.png)
 
-# [Requirments](docs/app-requirements.md)
-[Arbitrary Link Text](app-requirements)
+# [Requirments]((app-requirements)
+
 ## APIS
-GraphQL.Play uses the [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet) and there is an [example](./docs/orders-conversion.md) of converting an [graphql-dotnet/example-orders](https://github.com/graphql-dotnet/example-orders) into a plugin.  
+GraphQL.Play uses the [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet) and there is an [example](orders-conversion.md) of converting an [graphql-dotnet/example-orders](https://github.com/graphql-dotnet/example-orders) into a plugin.  
 
-If you want to learn how to write GraphQL apis, then go to [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet).  
+If you want to learn how to write GraphQL APIs, then go to [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet).  
 
-The kit includes a stock Token Exchange api, which follows the same plugin model that all subsequent apis will follow.  The Token Exchange is a must have api if any serious thought is given to sercuring your services.
+The kit includes a stock Token Exchange API, which follows the same plugin model that all subsequent APIs will follow.  The Token Exchange is a must-have API if any serious thought is given to securing your services.
 
 
 ## OAuth2
-[IdentityServer4](https://github.com/IdentityServer/IdentityServer4) is used as the OAuth2 engine.  So out of the box you get stuff like **client_credentials** flows.  I use the **client_credentials** flow when I want to allow B2B access to apis.  Being also a compliant OAuth2 service, thanks to **IdentityServer4**, you get all the discovery and token endpoints you would expect. 
+[IdentityServer4](https://github.com/IdentityServer/IdentityServer4) is used as the OAuth2 engine.  So out of the box, you get stuff like **client_credentials** flows.  I use the **client_credentials** flow when I want to allow B2B access to APIs.  Being also a compliant OAuth2 service, thanks to **IdentityServer4**, you get all the discovery and token endpoints you would expect. 
 
 There are also extension grants available that are basically a la carte apis to the OAuth2 token endpoint to mint arbitrary tokens.   
 ### Extension Grants  
-[arbitrary_no_subject](./docs/arbitrary_no_subject.md)  
-[arbitrary_identity](./docs/arbitrary_identity.md)  
-[arbitrary_resource_owner](./docs/arbitrary_resource_owner.md)  
+[arbitrary_no_subject](arbitrary_no_subject)  
+[arbitrary_identity](arbitrary_identity)  
+[arbitrary_resource_owner](arbitrary_resource_owner)  
 
 
 ## Authorization  
