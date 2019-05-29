@@ -28,7 +28,7 @@ We will inherit this class from [IQueryFieldRegistration](https://github.com/P7C
 
  # Registering Your New API  
  
- Registering occurs in our host apps [StartUp.cs](../blob/master/src/IdentityServer4-Extension-Grants-App/Startup.cs) using the following [registration extension](../blob/master/src/graphql-dotnet/example-orders/Orders/Extensions/AspNetCoreServiceExtensions.cs)  
+ Registering occurs in our host apps [StartUp.cs](../blob/master/src/GraphQLPlayApiOnlyApp/Startup.cs) using the following [registration extension](../blob/master/src/graphql-dotnet/example-orders/Orders/Extensions/AspNetCoreServiceExtensions.cs)  
   
  ```
  services.AddGraphQLOrders();
