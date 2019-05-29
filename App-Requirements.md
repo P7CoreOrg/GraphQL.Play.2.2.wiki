@@ -1,6 +1,3 @@
-# GraphQL.Play.2.2
-
-# Requirments
 [Visual Studio 2019](https://visualstudio.microsoft.com/downloads/)  
 I think there is c# 8 preview code in some of the projects where it may not work with 2017.
 ```
