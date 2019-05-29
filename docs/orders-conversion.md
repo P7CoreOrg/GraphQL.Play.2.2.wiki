@@ -12,23 +12,23 @@ Mutation, Query and Subscriptions now have to be registered with the DI using th
 [IQueryFieldRegistration](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/master/src/P7Core.GraphQLCore/IQueryFieldRegistration.cs)  
 [ISubscriptionFieldRegistration](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/master/src/P7Core.GraphQLCore/ISubscriptionFieldRegistration.cs)  
 
-# Mutation Converstion
+# Mutation Conversion
 [original](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/4c7398f24d62c72bb32519fadb10278b7ec1c8aa/src/graphql-dotnet/example-orders/Orders/Schema/OrdersMutation.cs)  
 You will notice that the original registers all the fields in the constructor.  
-We will inherit this class from [IMutationFieldRegistration](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/master/src/P7Core.GraphQLCore/IMutationFieldRegistration.cs) and move those registrations into the required method.  In the constructor we do our normal storing away of injected services.
+We will inherit this class from [IMutationFieldRegistration](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/master/src/P7Core.GraphQLCore/IMutationFieldRegistration.cs) and move those registrations into the required method.  In the constructor, we do our normal storing away of injected services.
 
 [converted](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/8e8492e03b3844ef189c4bc5f314c72652a18356/src/graphql-dotnet/example-orders/Orders/Schema/OrdersMutation.cs)  
 
-# Query Converstion
+# Query Conversion
 [original](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/4c7398f24d62c72bb32519fadb10278b7ec1c8aa/src/graphql-dotnet/example-orders/Orders/Schema/OrdersQuery.cs)  
 You will notice that the original registers all the fields in the constructor.  
-We will inherit this class from [IQueryFieldRegistration](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/master/src/P7Core.GraphQLCore/IQueryFieldRegistration.cs) and move those registrations into the required method.  In the constructor we do our normal storing away of injected services.
+We will inherit this class from [IQueryFieldRegistration](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/master/src/P7Core.GraphQLCore/IQueryFieldRegistration.cs) and move those registrations into the required method.  In the constructor, we do our normal storing away of injected services.
 
 [converted](https://github.com/P7CoreOrg/GraphQL.Play.2.2/blob/8e8492e03b3844ef189c4bc5f314c72652a18356/src/graphql-dotnet/example-orders/Orders/Schema/OrdersQuery.cs)  
 
  # Registering Your New API  
  
- Registering occurs in our host apps [StartUp.cs](../src/IdentityServer4-Extension-Grants-App/Startup.cs) using the following [registration extension](../src/graphql-dotnet/example-orders/Orders/Extensions/AspNetCoreServiceExtensions.cs)  
+ Registering occurs in our host apps [StartUp.cs](../blob/master/src/IdentityServer4-Extension-Grants-App/Startup.cs) using the following [registration extension](../blob/master/src/graphql-dotnet/example-orders/Orders/Extensions/AspNetCoreServiceExtensions.cs)  
   
  ```
  services.AddGraphQLOrders();
