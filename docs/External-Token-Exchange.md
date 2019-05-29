@@ -1,4 +1,4 @@
-The simplest way to externalize an exchange is to implement a POST endpoint which can be seen [here](../src/BriarRabbitTokenExchange/BriarRabbitController.cs).  This controller has an endpoint that returns OAuth2 minting instructions which tells the exchange to be our authority and take over the custodial responsiblity of managing tokens.    
+The simplest way to externalize an exchange is to implement a POST endpoint which can be seen [here](../blob/master/src/BriarRabbitTokenExchange/BriarRabbitController.cs).  This controller has an endpoint that returns OAuth2 minting instructions which tells the exchange to be our authority and take over the custodial responsiblity of managing tokens.    
 ```
 [HttpPost]
 [Authorize]
@@ -49,7 +49,7 @@ You can see that I have configured in where to get my b2b access_token from, and
 ```
 https://localhost:5001/api/token_exchange/briar_rabbit/token-exchange-validator
 ```
-Upon receiving OAuth2 minting instructions from the external handler, I also configured in what OAuth2 client_id I am to use to mint the tokens.  The OAuth2 clients are configured [here](../src/GraphQLPlayTokenExchangeOnlyApp/appsettings.Development.Clients.json)  
+Upon receiving OAuth2 minting instructions from the external handler, I also configured in what OAuth2 client_id I am to use to mint the tokens.  The OAuth2 clients are configured [here](../blob/master/src/GraphQLPlayTokenExchangeOnlyApp/appsettings.Development.Clients.json)  
 
 ```
 "clientId": "arbitrary-resource-owner-client"
@@ -94,7 +94,7 @@ Content-Type:application/json
   ]
 }
 ```  
-where **mapOpaqueKeyValuePairs** is a dictionary of key value pairs.  This set of data is an accumulation of all the pre-processers that fired prior to this final exchange being called.  You may not get anything but the option of a pre-processor to contribute something that gets passed downstresm is there.  
+where **mapOpaqueKeyValuePairs** is a dictionary of key-value pairs.  This set of data is an accumulation of all the pre-processors that fired prior to this final exchange being called.  You may not get anything but the option of a pre-processor to contribute something that gets passed downstream is there.  
 example;
 ```
 "mapOpaqueKeyValuePairs": {
@@ -277,7 +277,7 @@ example;
 The Kit exposes the following OAuth2 extension grants, and this reponse is telling the exchange to use these extension grants to mint the tokens.
 
 ## OAuth2
-[IdentityServer4](https://github.com/IdentityServer/IdentityServer4) is used as the OAuth2 engine.  So out of the box you get stuff like **client_credentials** flows.  I use the **client_credentials** flow when I want to allow B2B access to apis.  Being also a compliant OAuth2 service, thanks to **IdentityServer4**, you get all the discovery and token endpoints you would expect. 
+[IdentityServer4](https://github.com/IdentityServer/IdentityServer4) is used as the OAuth2 engine.  So out of the box, you get stuff like **client_credentials** flows.  I use the **client_credentials** flow when I want to allow B2B access to APIs.  Being also a compliant OAuth2 service, thanks to **IdentityServer4**, you get all the discovery and token endpoints you would expect. 
 
 There are also extension grants available that are basically a la carte apis to the OAuth2 token endpoint to mint arbitrary tokens.   
 ### Extension Grants  
