@@ -8,7 +8,7 @@ This project is a **GraphQL.NET based starter kit** that uses a plugin model whe
 ![alt text](docs/GraphQLPlay.png)
 
 # [Requirments](docs/app-requirements.md)
-
+[Arbitrary Link Text](app requirements)
 
 ## APIS
 GraphQL.Play uses the [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet) and there is an [example](./docs/orders-conversion.md) of converting an [graphql-dotnet/example-orders](https://github.com/graphql-dotnet/example-orders) into a plugin.  
