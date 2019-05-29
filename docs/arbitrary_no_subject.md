@@ -1,5 +1,4 @@
-
-# Extension Grant: arbitrary_no_subject  
+# Extension Grant
 This is really the only grant_type you will need...  
 
 ## Access Token Request  
