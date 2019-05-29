@@ -53,7 +53,7 @@ You can use the TokenExchange concept to build out an [Authorization Service](Au
 ## 2 Kits in One  
 For those that really love microservice you could spin up 2 versions of this where your [OAuth2 and TokenExchange](../blob/master/src/GraphQLPlayTokenExchangeOnlyApp) are in one service and your [API ONLY WebApp](../blob/master/src/GraphQLPlayApiOnlyApp) are in another.  Your APIs micro service would simply refer to the first one as its authorization authority.
 
-I personally like [monoliths](../blob/master/src/IdentityServer4-Extension-Grants-App) but in a pinch can spawn off a microservice.  In the end, you are trading one problem for another.  
+I personally like [monoliths](../blob/master/src/GraphQLPlayTokenExchangeOnlyApp) but in a pinch can spawn off a microservice.  In the end, you are trading one problem for another.  
 For the monolith approach, start with the TokenExchange app and keep adding APIs to it.
 
 
