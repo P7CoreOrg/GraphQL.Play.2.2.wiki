@@ -1,11 +1,11 @@
 # Custom ITokenExchangeHandler
 
 
-1. Introduce a new [ITokenExchangeHandler](../src/TokenExchange.Contracts/Services/GoogleMyCustomIdentityTokenExchangeHandler.cs) where you use the scheme name *google-my-custom" in the constructor to name the IdentityPrincipalEvaluator.  
+1. Introduce a new [ITokenExchangeHandler](../blob/master/src/TokenExchange.Contracts/Services/GoogleMyCustomIdentityTokenExchangeHandler.cs) where you use the scheme name *google-my-custom" in the constructor to name the IdentityPrincipalEvaluator.  
 This is where the real customization happens.  Here you can evaluate the claims, and with an optional string array called "Extras" that is passed in via the bind call, you can decide exactly what the following access_token will look like.
 You can reject the bind here as well.  
 
-2. Add a registration extension [here](../src/TokenExchange.Contracts/Extensions/AspNetCoreServiceCollectionExtensions.cs)  
+2. Add a registration extension [here](../blob/master/src/TokenExchange.Contracts/Extensions/AspNetCoreServiceCollectionExtensions.cs)  
 ```
  public static IServiceCollection AddDemoTokenExchangeHandlers(this IServiceCollection services)
 {
@@ -15,7 +15,7 @@ You can reject the bind here as well.
 }
 ```
 
-7. Register the handler in [Startup.cs](../src/IdentityServer4-Extension-Grants-App/Startup.cs).
+7. Register the handler in [Startup.cs](../blob/master/src/IdentityServer4-Extension-Grants-App/Startup.cs).
 ```
   services.AddDemoTokenExchangeHandlers();
 ```
@@ -38,7 +38,7 @@ query q($input: tokenExchange!) {
 ```
 ## Variables  
 The **tokenScheme** is a wellknown registered OIDC provider that is used to validate the token that is passsed in.  In this case "google".  
-The **exchange** is what custom echange is to be executed to produce the subsequent access_token.  
+The **exchange** is what custom exchange is to be executed to produce the subsequent access_token.  
 The **extras** are hints that are only known to the exchange.
 ```
 {
