@@ -1,8 +1,6 @@
-# Building Out An Authorization Service
+The token exchange service is really a pipeline where tokens come in, a series of pre-processors evaluates them and then finally a decision is made on what tokens are to be minted.  The name of the exchange depends on what is in the pipeline.
 
-The TokenExhange service is really a pipeline where tokens come in, a series of pre-processors evaluates them and then finally a decision is made on what tokens are to be minted.  The name of the exchange depends on what is in the pipeline.
-
-Lets look at an example of a user's id_token being sent through the exchange where the final result is an access_token to a service that the user purchased.
+Let us look at an example of a user's id_token being sent through the exchange where the final result is an access_token to a service that the user purchased.
 
 The Entry condition to the exchange would be the following;
 1. The users id_token
