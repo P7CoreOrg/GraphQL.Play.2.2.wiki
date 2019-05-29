@@ -5,7 +5,7 @@
 
 This project is a **GraphQL.NET based starter kit** that uses a plugin model when bringing in new APIs.  The goal was to make it as simple as possible when adding apis by fully adpoting how apis are writing with the [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet).  
 
-![alt text](./docs/GraphQLPlay.png)
+![alt text](../blob/master/docs/GraphQLPlay.png)
 
 # [Requirments](./docs/app-requirements.md)
 
