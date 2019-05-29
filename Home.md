@@ -20,7 +20,7 @@ The kit includes a stock Token Exchange API, which follows the same plugin model
 There are also extension grants available that are basically a la carte apis to the OAuth2 token endpoint to mint arbitrary tokens.   
 ### Extension Grants  
 [arbitrary_no_subject](arbitrary_no_subject)  
-[arbitrary_identity](Extension-Grant:-arbitrary_identity)  
+[arbitrary_identity](arbitrary_identity)  
 [arbitrary_resource_owner](arbitrary_resource_owner)  
 
 
