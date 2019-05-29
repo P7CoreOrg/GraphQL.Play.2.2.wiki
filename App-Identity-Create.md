@@ -1,5 +1,3 @@
-# App Identity Create
-
 ## Query 
 ```
 query q($input: appIdentityCreate!) {
