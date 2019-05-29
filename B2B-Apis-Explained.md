@@ -8,7 +8,7 @@ From the perspective of the kit, the following has to be introduced;
 5. Register the API via asp.net core's DI
 
 ## Introduce a new client  
-A new client is configured in via the OAuth2 component and is currently added in [appsettings.Development.Clients.json](../blob/master/src/GraphQLPlayApiOnlyApp/appsettings.Development.Clients.json)  
+A new client is configured in via the OAuth2 component and is currently added in [appsettings.Development.Clients.json](../blob/master/src/GraphQLPlayTokenExchangeOnlyApp/appsettings.Development.Clients.json)  
 ```
 "b2b-client": {
       "namespace": "b2b-org",
