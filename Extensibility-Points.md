@@ -1,5 +1,3 @@
-# Extensibility Points
-
 # APIs
 External facing APIs are based upon the work of the awesome [GraphQL.NET Project](https://github.com/graphql-dotnet/graphql-dotnet)  
 
