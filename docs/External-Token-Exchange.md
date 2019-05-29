@@ -1,4 +1,3 @@
-# External Token Exchange  
 The simplest way to externalize an exchange is to implement a POST endpoint which can be seen [here](../src/BriarRabbitTokenExchange/BriarRabbitController.cs).  This controller has an endpoint that returns OAuth2 minting instructions which tells the exchange to be our authority and take over the custodial responsiblity of managing tokens.    
 ```
 [HttpPost]
@@ -8,7 +7,7 @@ public Task<List<ExternalExchangeTokenResponse>> PostFinalPipelineExchangeAsync(
 {...}
 ```
 
-The exchange has a pipeline implementation where the simplest configuration tells the exchange not to look at the incomming tokens and simply pass them on to the external exchange validator.  The configuration can be seen [here](../src/GraphQLPlayTokenExchangeOnlyApp/appsettings.Development.TokenExchange.json)  
+The exchange has a pipeline implementation where the simplest configuration tells the exchange not to look at the incoming tokens and simply pass them on to the external exchange validator.  The configuration can be seen [here](../src/GraphQLPlayTokenExchangeOnlyApp/appsettings.Development.TokenExchange.json)  
 
 ```
 "externalExchanges": [
@@ -112,7 +111,7 @@ example;
     "string"
   ]
 ```  
-where **extras** is an open ended array of strings that are hints to the incoming exchange.  It is opaquely passed along.
+where **extras** is an open-ended array of strings that are hints to the incoming exchange.  It is opaquely passed along.
 example;  
 ```
 "tokens": [
@@ -194,7 +193,7 @@ where **scope** is a space separated string.
 | scope  | description |
 | ------------- | ------------- |
 | offline_access  | Use if you want refresh_token(s)  |
-| any_thing  | This is open ended  |  
+| any_thing  | This is open-ended  |  
 
 example;
 ```
@@ -219,12 +218,12 @@ example;
  "subject": "MrRabbit"
 ```
 where **accessTokenLifetime** is a int.  
-This value is configured as a high end value, and here you get to pull it back.  You can't make it bigger than what is configured on the back end.  
+This value is configured as a high-end value, and here you get to pull it back.  You can't make it bigger than what is configured on the back end.  
 example;
 ```
 "accessTokenLifetime": 3600
 ```
-where **httpHeaders** is an open ended name value pair that you can tell clients what they need to put as headers when they make authorized calls using the access_tokens.
+where **httpHeaders** is an open-ended name-value pair that you can tell clients what they need to put as headers when they make authorized calls using the access_tokens.
 This can be anything.  
 
 example;
