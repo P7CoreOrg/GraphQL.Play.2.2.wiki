@@ -1,6 +1,3 @@
-# GraphQL.NET based starter kit
-### With some killer reusable stock APIS  
-
 # What does this app do and why do I want it?  
 
 This project is a **GraphQL.NET based starter kit** that uses a plugin model when bringing in new APIs.  The goal was to make it as simple as possible when adding APIs by fully adopting how APIs are writing with the [GraphQL.Net Project](https://github.com/graphql-dotnet/graphql-dotnet).  
