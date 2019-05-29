@@ -1,3 +1,4 @@
+# Extension Grant
 ## Access Token Request  
 
    The client makes a request to the token endpoint by adding the
