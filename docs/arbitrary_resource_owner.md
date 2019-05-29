@@ -1,4 +1,4 @@
-# Extension Grant: arbitrary_resource_owner  
+# Extension Grant
 ## Access Token Request  
 
    The client makes a request to the token endpoint by adding the
