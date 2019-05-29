@@ -43,7 +43,7 @@ Token Exchanges are the cool part of the kit.  In real life, you exchange your i
 
 The kit comes with a pipeline exchange where an external POST handler is all that is needed to be part of the pipeline as the final exchange [External-Token-Exchange](External-Token-Exchange).  The pipeline exchange allows for [in-proc plugins](../blob/master/src/TokenExchange.Contracts/Services/ValidateAndStripSignatureTokenExchangeHandlerPreProcessor.cs) to be registered as well-known pre-processors but for most things you may not need to extend the core app.
 
-You can use the TokenExchange concept to build out an [Authorization Service](Authorization-Service).  
+You can use the TokenExchange concept to build out an [Authorization Service](Building-Out-An-Authorization-Service).  
 
 
 
