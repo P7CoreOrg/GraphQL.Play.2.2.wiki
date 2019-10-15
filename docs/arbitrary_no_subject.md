@@ -1,5 +1,5 @@
 # Extension Grant
-This is really the only grant_type you will need...  
+ 
 
 ## Access Token Request  
 
